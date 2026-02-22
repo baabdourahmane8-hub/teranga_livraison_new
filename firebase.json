@@ -1,0 +1,34 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "terangalivraison-15c3f",
+          "appId": "1:723723085125:android:87e86341cc002de3f28a2c",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "terangalivraison-15c3f",
+          "configurations": {
+            "android": "1:723723085125:android:87e86341cc002de3f28a2c",
+            "ios": "1:723723085125:ios:6c2f8f664aa4e421f28a2c",
+            "macos": "1:723723085125:ios:6c2f8f664aa4e421f28a2c",
+            "web": "1:723723085125:web:3d9915a1b94b28c1f28a2c",
+            "windows": "1:723723085125:web:fb01dc35e8c35d63f28a2c"
+          }
+        }
+      }
+    }
+  },
+  "emulators": {
+    "firestore": {
+      "port": 8080
+    },
+    "ui": {
+      "enabled": true
+    },
+    "singleProjectMode": true
+  }
+}

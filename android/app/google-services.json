@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "723723085125",
+    "project_id": "terangalivraison-15c3f",
+    "storage_bucket": "terangalivraison-15c3f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:723723085125:android:87e86341cc002de3f28a2c",
+        "android_client_info": {
+          "package_name": "com.example.teranga_livraison_new"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCz_qgrJavUaGEL8FiuykoME7MrBvOv-f0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
